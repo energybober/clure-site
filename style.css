@@ -453,6 +453,7 @@ footer span {
   display: grid;
   gap: 22px;
   margin: 0 auto 70px;
+  width: 100%;
   max-width: 980px;
 }
 .archive-hero img,
