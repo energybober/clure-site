@@ -168,6 +168,19 @@ footer a:hover,
 .event:last-child .info h2 {
   margin-bottom: 9px;
 }
+.year-break {
+  margin: 0 0 18px;
+  font-size: var(--logo-size);
+  line-height: 1;
+  letter-spacing: -0.06em;
+  font-weight: 600;
+}
+.year-break-link {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 14px;
+  text-decoration: none;
+}
 footer {
   display: flex;
   justify-content: space-between;
