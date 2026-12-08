@@ -175,6 +175,9 @@ footer a:hover,
   letter-spacing: -0.06em;
   font-weight: 600;
 }
+.year-break-nowrap {
+  white-space: nowrap;
+}
 .year-break-link {
   display: inline-block;
   font-family: var(--mono);
